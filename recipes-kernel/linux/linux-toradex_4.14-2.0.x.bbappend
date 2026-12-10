@@ -29,7 +29,7 @@ SRC_URI += "\
 "
 
 # Revision to be used for current branch
-SRCREV = "a7e9e1bf92e76eaf98fe7bc7bff59f81d5fd2c60"
+SRCREV = "e33a6e00a24ee8f5b4e28d8f6528846fd3a0d8db"
 SRCBRANCH="github_publication_SC4500"
 
 # Use AUTOREV only during development to follow automatically new commits on a branch
